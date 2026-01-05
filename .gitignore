@@ -1,0 +1,26 @@
+# 의존성 폴더
+node_modules/
+vendor/
+
+# 빌드 결과물
+dist/
+build/
+*.exe
+*.dll
+
+# IDE 설정
+.idea/
+*.suo
+*.user
+
+# 로그 파일
+*.log
+logs/
+
+# 환경 설정 파일 (민감한 정보)
+.env
+.env.local
+
+# OS 생성 파일
+Thumbs.db
+.DS_Store
